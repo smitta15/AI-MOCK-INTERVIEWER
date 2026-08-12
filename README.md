@@ -74,16 +74,14 @@ interfaces support multiple inheritance of type.
 ### Backend
 
 * Python
-* [Add your backend framework here]
-
+  
 ### Frontend
 
-* [Add your frontend technology here]
+* streamlit
 
 ### APIs / Libraries
 
-* [Add the LLM/API used in your project]
-* [Add other important libraries]
+* GEMINI_API_KEY
 
 > Update this section with the exact technologies used in the project.
 
