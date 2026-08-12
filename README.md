@@ -83,7 +83,6 @@ interfaces support multiple inheritance of type.
 
 * GEMINI_API_KEY
 
-> Update this section with the exact technologies used in the project.
 
 ## 📂 Project Structure
 
